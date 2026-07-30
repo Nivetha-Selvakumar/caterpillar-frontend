@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Dashboard from './components/dashboard/Dashbaord';
 import MainLayout from './common-components/layout/Mainlayout';
+import CheckInOut from './components/checkInOrOut/CheckInOut';
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
           <Route index element={<Navigate to="/dashboard" />} />
 
           <Route path="dashboard" element={<Dashboard />} />
+          <Route path="checkin-checkout" element={<CheckInOut />} />
 
         </Route>
 
